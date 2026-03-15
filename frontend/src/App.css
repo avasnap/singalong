@@ -1,0 +1,348 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f0f1a;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: #888;
+  margin-bottom: 1.5rem;
+}
+
+/* Upload Form */
+.upload-form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #1a1a2e;
+  border-radius: 8px;
+}
+
+.upload-form input[type="file"] {
+  color: #ccc;
+}
+
+.upload-form input[type="text"] {
+  background: #252540;
+  border: 1px solid #333;
+  color: #e0e0e0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+button, .btn {
+  background: #4a9eff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #3a8eef;
+}
+
+button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.record-btn {
+  background: #e53935;
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+}
+
+.record-btn:hover {
+  background: #c62828;
+}
+
+.stop-btn {
+  background: #ff9800;
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+}
+
+.stop-btn:hover {
+  background: #e68a00;
+}
+
+/* Song Cards */
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.song-card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: border-color 0.2s, transform 0.1s;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.song-card.ready:hover {
+  border-color: #4a9eff;
+  transform: translateY(-2px);
+}
+
+.song-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.song-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.status-badge {
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge.processing {
+  background: #ff980033;
+  color: #ff9800;
+}
+
+.status-badge.ready {
+  background: #4caf5033;
+  color: #4caf50;
+}
+
+.status-badge.error {
+  background: #f4433633;
+  color: #f44336;
+}
+
+/* Practice Session */
+.practice-session {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.audio-player audio {
+  width: 100%;
+  max-width: 400px;
+}
+
+.record-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.progress-bar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #2a2a4a;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4a9eff;
+  transition: width 0.05s linear;
+}
+
+.progress-time {
+  font-size: 0.85rem;
+  color: #888;
+  text-align: right;
+}
+
+.pitch-canvas {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 8px;
+  border: 1px solid #2a2a4a;
+}
+
+/* Score Card */
+.score-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: #1a1a2e;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.score-grade {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.score-main {
+  margin-bottom: 0.5rem;
+}
+
+.score-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.score-label {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.score-metrics {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.metric-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.metric-label {
+  color: #888;
+  font-size: 0.8rem;
+}
+
+/* Progress */
+.stats-grid {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: #1a1a2e;
+  border-radius: 8px;
+  padding: 1.25rem;
+  flex: 1;
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4a9eff;
+}
+
+.stat-label {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.progress-chart {
+  background: #1a1a2e;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.progress-chart h3 {
+  margin-bottom: 1rem;
+}
+
+.sessions-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1a1a2e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sessions-table th,
+.sessions-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.sessions-table th {
+  background: #252540;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #888;
+  text-transform: uppercase;
+}
+
+/* Links */
+.back-link,
+.progress-link {
+  color: #4a9eff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.back-link:hover,
+.progress-link:hover {
+  text-decoration: underline;
+}
+
+/* Error & Empty */
+.error {
+  color: #f44336;
+  font-size: 0.85rem;
+}
+
+.empty-state {
+  color: #666;
+  text-align: center;
+  padding: 3rem 0;
+}

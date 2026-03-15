@@ -1,0 +1,22 @@
+{
+  "audio_file": "storage/uploads/3edb24fb-ece2-466e-99ff-7b297a5c57d7.mp3",
+  "sample_rate": 44100,
+  "demucs": {
+    "detected_frames": 5145,
+    "total_frames": 23497,
+    "detection_ratio": 0.21896412307954208,
+    "mean_pitch_hz": 226.73453838678327,
+    "std_pitch_hz": 81.46630835953916,
+    "min_pitch_hz": 83.81,
+    "max_pitch_hz": 460.6
+  },
+  "hpss": {
+    "detected_frames": 3647,
+    "total_frames": 23497,
+    "detection_ratio": 0.1552113035706686,
+    "mean_pitch_hz": 114.38361667123662,
+    "std_pitch_hz": 50.287766955797835,
+    "min_pitch_hz": 65.76,
+    "max_pitch_hz": 333.31
+  }
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Config Tester</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0f0f1a;
+            color: #e0e0e0;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 { margin-bottom: 0.5rem; font-size: 1.8rem; }
+        .subtitle { color: #888; margin-bottom: 2rem; }
+
+        .controls {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: center;
+        }
+        input { padding: 0.5rem 0.75rem; background: #252540; border: 1px solid #333; color: #e0e0e0; border-radius: 4px; }
+        button {
+            background: #4a9eff;
+            color: white;
+            border: none;
+            padding: 0.5rem 1.25rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+        button:hover { background: #3a8eef; }
+        button:disabled { background: #555; cursor: not-allowed; }
+
+        .zone {
+            background: #1a1a2e;
+            border: 1px solid #2a2a4a;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .zone-header {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .zone-time {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .player-box {
+            background: #252540;
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+        }
+        .player-box audio {
+            width: 100%;
+        }
+
+        .question {
+            font-weight: 500;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: #252540;
+            border-radius: 6px;
+            border-left: 3px solid #4a9eff;
+        }
+
+        .options {
+            display: grid;
+            gap: 0.5rem;
+        }
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            background: #252540;
+            border: 1px solid #333;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .option:hover {
+            border-color: #4a9eff;
+            background: #2a2a40;
+        }
+        .option input[type="radio"] {
+            cursor: pointer;
+        }
+
+        .config-data {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: #252540;
+            border-radius: 6px;
+            font-size: 0.85rem;
+        }
+        .config-data div {
+            padding: 0.25rem 0;
+        }
+
+        .summary {
+            background: #1a1a2e;
+            border: 1px solid #2a2a4a;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            text-align: center;
+        }
+        .summary h2 { margin-bottom: 1rem; font-size: 1.1rem; }
+        .progress { color: #888; margin-bottom: 1rem; }
+        .results { font-size: 0.9rem; }
+        .result-row { padding: 0.5rem 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚙️ Config Tester</h1>
+        <div class="subtitle" id="subtitleText"></div>
+
+        <div class="controls">
+            <input type="text" id="songId" placeholder="Song ID" value="6344921d-0e51-4b5a-ac20-10f15dea01f2">
+            <button onclick="loadReport()">Load Report</button>
+        </div>
+
+        <div id="zones"></div>
+        <div id="summary"></div>
+    </div>
+
+    <script>
+        let report = null;
+        let evals = {};
+        let testType = 'voicing';
+
+        async function loadReport() {
+            const songId = document.getElementById('songId').value;
+            testType = new URLSearchParams(window.location.search).get('type') || 'voicing';
+
+            let reportPath;
+            if (testType === 'energy') {
+                reportPath = `pitch_test_report_${songId}.json`; // Will need separate energy report
+                document.getElementById('subtitleText').textContent = 'Energy threshold test: which threshold rejects bleed best?';
+            } else {
+                reportPath = `pitch_test_report_${songId}.json`;
+                document.getElementById('subtitleText').textContent = '1-second clips: listen and pick which config is correct';
+            }
+
+            try {
+                const response = await fetch(reportPath);
+                if (!response.ok) throw new Error('Report not found');
+                report = await response.json();
+                evals = {};
+                renderZones();
+            } catch (e) {
+                alert(`Error: ${e.message}\n\nFor voicing: python test_pitch_configs.py ${songId}\nFor energy: python test_energy_threshold.py ${songId}`);
+            }
+        }
+
+        function renderZones() {
+            if (!report) return;
+
+            const container = document.getElementById('zones');
+            container.innerHTML = '';
+
+            report.summary.top_problem_zones.forEach((zone, idx) => {
+                const zoneHtml = `
+                    <div class="zone">
+                        <div class="zone-header">Zone ${idx + 1}: ${zone.time_start.toFixed(1)}s - ${zone.time_end.toFixed(1)}s</div>
+
+                        <div class="player-box">
+                            <audio controls style="width: 100%;">
+                                <source src="http://localhost:8001/api/songs/${report.song_id}/vocals-clip?start_sec=${zone.time_start}&duration_sec=1.0" type="audio/wav">
+                            </audio>
+                        </div>
+
+                        <div class="question">❓ Listen: ${testType === 'energy' ? 'Which threshold best rejects bleed?' : 'Is there vocal here?'}</div>
+
+                        <div class="options">
+                            ${testType === 'energy' ?
+                                report.configs.map((config, i) => `
+                                    <label class="option">
+                                        <input type="radio" name="zone-${idx}" value="${config.name}" onchange="recordVote(${idx}, '${config.name}')">
+                                        <span><strong>${config.name}</strong></span>
+                                    </label>
+                                `).join('')
+                                :
+                                `
+                                <label class="option">
+                                    <input type="radio" name="zone-${idx}" value="yes" onchange="recordVote(${idx}, 'yes')">
+                                    <span><strong>Yes, vocal present</strong> → HIGHEST %</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="zone-${idx}" value="no" onchange="recordVote(${idx}, 'no')">
+                                    <span><strong>No vocal/bleed</strong> → LOWEST %</span>
+                                </label>
+                                `
+                            }
+                        </div>
+
+                        <div class="config-data">
+                            <div style="font-weight: 500; margin-bottom: 0.5rem;">Detection by config:</div>
+                            ${report.configs.map(config => {
+                                const result = zone.config_results[config.name];
+                                const pct = (result.voiced_ratio * 100).toFixed(0);
+                                return `<div><strong>${config.name}</strong>: ${pct}% voiced</div>`;
+                            }).join('')}
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += zoneHtml;
+            });
+
+            updateSummary();
+        }
+
+        function recordVote(zoneIdx, vote) {
+            evals[zoneIdx] = vote;
+            updateSummary();
+        }
+
+        function updateSummary() {
+            if (!report) return;
+
+            const total = report.summary.top_problem_zones.length;
+            const completed = Object.keys(evals).length;
+            const pct = Math.round((completed / total) * 100);
+
+            let html = `
+                <div class="summary">
+                    <h2>Progress</h2>
+                    <div class="progress">${completed} / ${total} zones evaluated (${pct}%)</div>
+            `;
+
+            if (completed === total) {
+                html += `
+                    <div style="margin: 1rem 0; padding: 1rem; background: #2a3a2a; border-radius: 6px;">
+                        ✅ <strong>All zones evaluated!</strong>
+                    </div>
+                    <div class="results">
+                        <div style="margin-top: 1rem; text-align: left;">
+                            <div style="font-weight: 500; margin-bottom: 0.5rem;">Your picks:</div>
+                            ${Object.entries(evals).map(([idx, vote]) => {
+                                return `<div class="result-row">Zone ${parseInt(idx)+1}: <strong>${vote}</strong></div>`;
+                            }).join('')}
+                        </div>
+                    </div>
+                    <div style="margin-top: 1rem; color: #888; font-size: 0.85rem;">
+                        ℹ️ Tell me which ${testType === 'energy' ? 'energy threshold' : 'config'} wins overall.
+                    </div>
+                `;
+            }
+
+            html += `</div>`;
+            document.getElementById('summary').innerHTML = html;
+        }
+
+        window.onload = () => {
+            const songId = new URLSearchParams(window.location.search).get('song');
+            if (songId) {
+                document.getElementById('songId').value = songId;
+                loadReport();
+            }
+        };
+    </script>
+</body>
+</html>

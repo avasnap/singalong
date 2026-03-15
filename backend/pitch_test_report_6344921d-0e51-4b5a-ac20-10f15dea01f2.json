@@ -1,0 +1,1554 @@
+{
+  "song_id": "6344921d-0e51-4b5a-ac20-10f15dea01f2",
+  "num_configs": 5,
+  "configs": [
+    {
+      "name": "Energy 0.01",
+      "separation_model": "htdemucs",
+      "voicing_threshold": 0.1
+    },
+    {
+      "name": "Energy 0.02",
+      "separation_model": "htdemucs",
+      "voicing_threshold": 0.1
+    },
+    {
+      "name": "Energy 0.03",
+      "separation_model": "htdemucs",
+      "voicing_threshold": 0.1
+    },
+    {
+      "name": "Energy 0.05",
+      "separation_model": "htdemucs",
+      "voicing_threshold": 0.1
+    },
+    {
+      "name": "Energy 0.1",
+      "separation_model": "htdemucs",
+      "voicing_threshold": 0.1
+    }
+  ],
+  "disagreement_zones": [
+    {
+      "time_start": 136.0,
+      "time_end": 137.0,
+      "disagreement_score": 0.1442,
+      "voiced_scores": {
+        "Energy 0.01": 0.977,
+        "Energy 0.02": 0.977,
+        "Energy 0.03": 0.977,
+        "Energy 0.05": 0.651,
+        "Energy 0.1": 0.0
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            389.56,
+            382.87,
+            380.66
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            389.56,
+            382.87,
+            380.66
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            389.56,
+            382.87,
+            380.66
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.651,
+          "pitch_count": 28,
+          "total_frames": 43,
+          "sample_freqs": [
+            389.56,
+            382.87,
+            380.66
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.0,
+          "pitch_count": 0,
+          "total_frames": 43,
+          "sample_freqs": []
+        }
+      }
+    },
+    {
+      "time_start": 230.0,
+      "time_end": 231.0,
+      "disagreement_score": 0.0667,
+      "voiced_scores": {
+        "Energy 0.01": 0.953,
+        "Energy 0.02": 0.953,
+        "Energy 0.03": 0.953,
+        "Energy 0.05": 0.93,
+        "Energy 0.1": 0.302
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.953,
+          "pitch_count": 41,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            245.41,
+            187.06
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.953,
+          "pitch_count": 41,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            245.41,
+            187.06
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.953,
+          "pitch_count": 41,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            245.41,
+            187.06
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.93,
+          "pitch_count": 40,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            245.41,
+            187.06
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.302,
+          "pitch_count": 13,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            245.41,
+            187.06
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 231.0,
+      "time_end": 232.0,
+      "disagreement_score": 0.0403,
+      "voiced_scores": {
+        "Energy 0.01": 0.698,
+        "Energy 0.02": 0.581,
+        "Energy 0.03": 0.488,
+        "Energy 0.05": 0.349,
+        "Energy 0.1": 0.116
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.698,
+          "pitch_count": 30,
+          "total_frames": 43,
+          "sample_freqs": [
+            209.97,
+            221.17,
+            238.42
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.581,
+          "pitch_count": 25,
+          "total_frames": 43,
+          "sample_freqs": [
+            209.97,
+            221.17,
+            238.42
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.488,
+          "pitch_count": 21,
+          "total_frames": 43,
+          "sample_freqs": [
+            209.97,
+            221.17,
+            238.42
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.349,
+          "pitch_count": 15,
+          "total_frames": 43,
+          "sample_freqs": [
+            209.97,
+            221.17,
+            238.42
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.116,
+          "pitch_count": 5,
+          "total_frames": 43,
+          "sample_freqs": [
+            254.06,
+            261.51,
+            264.54
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 228.0,
+      "time_end": 229.0,
+      "disagreement_score": 0.0294,
+      "voiced_scores": {
+        "Energy 0.01": 0.721,
+        "Energy 0.02": 0.721,
+        "Energy 0.03": 0.721,
+        "Energy 0.05": 0.581,
+        "Energy 0.1": 0.279
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.721,
+          "pitch_count": 31,
+          "total_frames": 43,
+          "sample_freqs": [
+            257.01,
+            255.53,
+            255.53
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.721,
+          "pitch_count": 31,
+          "total_frames": 43,
+          "sample_freqs": [
+            257.01,
+            255.53,
+            255.53
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.721,
+          "pitch_count": 31,
+          "total_frames": 43,
+          "sample_freqs": [
+            257.01,
+            255.53,
+            255.53
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.581,
+          "pitch_count": 25,
+          "total_frames": 43,
+          "sample_freqs": [
+            257.01,
+            255.53,
+            255.53
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.279,
+          "pitch_count": 12,
+          "total_frames": 43,
+          "sample_freqs": [
+            257.01,
+            255.53,
+            255.53
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 261.0,
+      "time_end": 262.0,
+      "disagreement_score": 0.0273,
+      "voiced_scores": {
+        "Energy 0.01": 0.349,
+        "Energy 0.02": 0.349,
+        "Energy 0.03": 0.349,
+        "Energy 0.05": 0.023,
+        "Energy 0.1": 0.0
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.349,
+          "pitch_count": 15,
+          "total_frames": 43,
+          "sample_freqs": [
+            854.56,
+            884.69,
+            889.82
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.349,
+          "pitch_count": 15,
+          "total_frames": 43,
+          "sample_freqs": [
+            854.56,
+            884.69,
+            889.82
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.349,
+          "pitch_count": 15,
+          "total_frames": 43,
+          "sample_freqs": [
+            854.56,
+            884.69,
+            889.82
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.023,
+          "pitch_count": 1,
+          "total_frames": 43,
+          "sample_freqs": [
+            854.56
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.0,
+          "pitch_count": 0,
+          "total_frames": 43,
+          "sample_freqs": []
+        }
+      }
+    },
+    {
+      "time_start": 87.0,
+      "time_end": 88.0,
+      "disagreement_score": 0.0271,
+      "voiced_scores": {
+        "Energy 0.01": 0.558,
+        "Energy 0.02": 0.488,
+        "Energy 0.03": 0.395,
+        "Energy 0.05": 0.186,
+        "Energy 0.1": 0.14
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.558,
+          "pitch_count": 24,
+          "total_frames": 43,
+          "sample_freqs": [
+            223.74,
+            225.04,
+            230.3
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.488,
+          "pitch_count": 21,
+          "total_frames": 43,
+          "sample_freqs": [
+            223.74,
+            225.04,
+            230.3
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.395,
+          "pitch_count": 17,
+          "total_frames": 43,
+          "sample_freqs": [
+            223.74,
+            225.04,
+            230.3
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.186,
+          "pitch_count": 8,
+          "total_frames": 43,
+          "sample_freqs": [
+            226.34,
+            226.34,
+            285.17
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.14,
+          "pitch_count": 6,
+          "total_frames": 43,
+          "sample_freqs": [
+            285.17,
+            333.31,
+            335.24
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 242.0,
+      "time_end": 243.0,
+      "disagreement_score": 0.0261,
+      "voiced_scores": {
+        "Energy 0.01": 0.698,
+        "Energy 0.02": 0.558,
+        "Energy 0.03": 0.488,
+        "Energy 0.05": 0.419,
+        "Energy 0.1": 0.209
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.698,
+          "pitch_count": 30,
+          "total_frames": 43,
+          "sample_freqs": [
+            258.5,
+            260.0,
+            263.02
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.558,
+          "pitch_count": 24,
+          "total_frames": 43,
+          "sample_freqs": [
+            258.5,
+            260.0,
+            263.02
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.488,
+          "pitch_count": 21,
+          "total_frames": 43,
+          "sample_freqs": [
+            258.5,
+            260.0,
+            263.02
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.419,
+          "pitch_count": 18,
+          "total_frames": 43,
+          "sample_freqs": [
+            258.5,
+            260.0,
+            263.02
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.209,
+          "pitch_count": 9,
+          "total_frames": 43,
+          "sample_freqs": [
+            258.5,
+            260.0,
+            263.02
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 157.0,
+      "time_end": 158.0,
+      "disagreement_score": 0.0255,
+      "voiced_scores": {
+        "Energy 0.01": 0.953,
+        "Energy 0.02": 0.953,
+        "Energy 0.03": 0.93,
+        "Energy 0.05": 0.814,
+        "Energy 0.1": 0.535
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.953,
+          "pitch_count": 41,
+          "total_frames": 43,
+          "sample_freqs": [
+            296.94,
+            295.23,
+            296.94
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.953,
+          "pitch_count": 41,
+          "total_frames": 43,
+          "sample_freqs": [
+            296.94,
+            295.23,
+            296.94
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.93,
+          "pitch_count": 40,
+          "total_frames": 43,
+          "sample_freqs": [
+            296.94,
+            295.23,
+            296.94
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.814,
+          "pitch_count": 35,
+          "total_frames": 43,
+          "sample_freqs": [
+            296.94,
+            295.23,
+            296.94
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.535,
+          "pitch_count": 23,
+          "total_frames": 43,
+          "sample_freqs": [
+            296.94,
+            295.23,
+            296.94
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 237.0,
+      "time_end": 238.0,
+      "disagreement_score": 0.0239,
+      "voiced_scores": {
+        "Energy 0.01": 0.744,
+        "Energy 0.02": 0.744,
+        "Energy 0.03": 0.744,
+        "Energy 0.05": 0.698,
+        "Energy 0.1": 0.349
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.744,
+          "pitch_count": 32,
+          "total_frames": 43,
+          "sample_freqs": [
+            245.41,
+            248.26,
+            248.26
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.744,
+          "pitch_count": 32,
+          "total_frames": 43,
+          "sample_freqs": [
+            245.41,
+            248.26,
+            248.26
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.744,
+          "pitch_count": 32,
+          "total_frames": 43,
+          "sample_freqs": [
+            245.41,
+            248.26,
+            248.26
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.698,
+          "pitch_count": 30,
+          "total_frames": 43,
+          "sample_freqs": [
+            245.41,
+            248.26,
+            248.26
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.349,
+          "pitch_count": 15,
+          "total_frames": 43,
+          "sample_freqs": [
+            245.41,
+            248.26,
+            248.26
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 205.0,
+      "time_end": 206.0,
+      "disagreement_score": 0.0199,
+      "voiced_scores": {
+        "Energy 0.01": 0.512,
+        "Energy 0.02": 0.419,
+        "Energy 0.03": 0.326,
+        "Energy 0.05": 0.279,
+        "Energy 0.1": 0.093
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.512,
+          "pitch_count": 22,
+          "total_frames": 43,
+          "sample_freqs": [
+            267.62,
+            267.62,
+            264.54
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.419,
+          "pitch_count": 18,
+          "total_frames": 43,
+          "sample_freqs": [
+            267.62,
+            267.62,
+            264.54
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.326,
+          "pitch_count": 14,
+          "total_frames": 43,
+          "sample_freqs": [
+            267.62,
+            267.62,
+            264.54
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.279,
+          "pitch_count": 12,
+          "total_frames": 43,
+          "sample_freqs": [
+            267.62,
+            267.62,
+            264.54
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.093,
+          "pitch_count": 4,
+          "total_frames": 43,
+          "sample_freqs": [
+            267.62,
+            267.62,
+            264.54
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 279.0,
+      "time_end": 280.0,
+      "disagreement_score": 0.0189,
+      "voiced_scores": {
+        "Energy 0.01": 0.395,
+        "Energy 0.02": 0.395,
+        "Energy 0.03": 0.395,
+        "Energy 0.05": 0.372,
+        "Energy 0.1": 0.047
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.395,
+          "pitch_count": 17,
+          "total_frames": 43,
+          "sample_freqs": [
+            246.83,
+            241.19,
+            234.33
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.395,
+          "pitch_count": 17,
+          "total_frames": 43,
+          "sample_freqs": [
+            246.83,
+            241.19,
+            234.33
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.395,
+          "pitch_count": 17,
+          "total_frames": 43,
+          "sample_freqs": [
+            246.83,
+            241.19,
+            234.33
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.372,
+          "pitch_count": 16,
+          "total_frames": 43,
+          "sample_freqs": [
+            246.83,
+            241.19,
+            234.33
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.047,
+          "pitch_count": 2,
+          "total_frames": 43,
+          "sample_freqs": [
+            200.49,
+            212.41
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 26.0,
+      "time_end": 27.0,
+      "disagreement_score": 0.0108,
+      "voiced_scores": {
+        "Energy 0.01": 0.953,
+        "Energy 0.02": 0.93,
+        "Energy 0.03": 0.86,
+        "Energy 0.05": 0.767,
+        "Energy 0.1": 0.674
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.953,
+          "pitch_count": 41,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            249.7,
+            248.26
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.93,
+          "pitch_count": 40,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            249.7,
+            248.26
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.86,
+          "pitch_count": 37,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            249.7,
+            248.26
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.767,
+          "pitch_count": 33,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            249.7,
+            248.26
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.674,
+          "pitch_count": 29,
+          "total_frames": 43,
+          "sample_freqs": [
+            249.7,
+            249.7,
+            248.26
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 86.0,
+      "time_end": 87.0,
+      "disagreement_score": 0.0105,
+      "voiced_scores": {
+        "Energy 0.01": 0.977,
+        "Energy 0.02": 0.977,
+        "Energy 0.03": 0.977,
+        "Energy 0.05": 0.977,
+        "Energy 0.1": 0.721
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            302.13,
+            300.39,
+            300.39
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            302.13,
+            300.39,
+            300.39
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            302.13,
+            300.39,
+            300.39
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.977,
+          "pitch_count": 42,
+          "total_frames": 43,
+          "sample_freqs": [
+            302.13,
+            300.39,
+            300.39
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.721,
+          "pitch_count": 31,
+          "total_frames": 43,
+          "sample_freqs": [
+            302.13,
+            300.39,
+            300.39
+          ]
+        }
+      }
+    },
+    {
+      "time_start": 112.0,
+      "time_end": 113.0,
+      "disagreement_score": 0.0101,
+      "voiced_scores": {
+        "Energy 0.01": 0.558,
+        "Energy 0.02": 0.488,
+        "Energy 0.03": 0.442,
+        "Energy 0.05": 0.419,
+        "Energy 0.1": 0.256
+      },
+      "config_results": {
+        "Energy 0.01": {
+          "voiced_ratio": 0.558,
+          "pitch_count": 24,
+          "total_frames": 43,
+          "sample_freqs": [
+            188.15,
+            192.54,
+            198.18
+          ]
+        },
+        "Energy 0.02": {
+          "voiced_ratio": 0.488,
+          "pitch_count": 21,
+          "total_frames": 43,
+          "sample_freqs": [
+            188.15,
+            192.54,
+            198.18
+          ]
+        },
+        "Energy 0.03": {
+          "voiced_ratio": 0.442,
+          "pitch_count": 19,
+          "total_frames": 43,
+          "sample_freqs": [
+            188.15,
+            192.54,
+            198.18
+          ]
+        },
+        "Energy 0.05": {
+          "voiced_ratio": 0.419,
+          "pitch_count": 18,
+          "total_frames": 43,
+          "sample_freqs": [
+            188.15,
+            192.54,
+            198.18
+          ]
+        },
+        "Energy 0.1": {
+          "voiced_ratio": 0.256,
+          "pitch_count": 11,
+          "total_frames": 43,
+          "sample_freqs": [
+            188.15,
+            192.54,
+            198.18
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_zones_tested": 14,
+    "highest_disagreement": 0.1442,
+    "top_problem_zones": [
+      {
+        "time_start": 136.0,
+        "time_end": 137.0,
+        "disagreement_score": 0.1442,
+        "voiced_scores": {
+          "Energy 0.01": 0.977,
+          "Energy 0.02": 0.977,
+          "Energy 0.03": 0.977,
+          "Energy 0.05": 0.651,
+          "Energy 0.1": 0.0
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.977,
+            "pitch_count": 42,
+            "total_frames": 43,
+            "sample_freqs": [
+              389.56,
+              382.87,
+              380.66
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.977,
+            "pitch_count": 42,
+            "total_frames": 43,
+            "sample_freqs": [
+              389.56,
+              382.87,
+              380.66
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.977,
+            "pitch_count": 42,
+            "total_frames": 43,
+            "sample_freqs": [
+              389.56,
+              382.87,
+              380.66
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.651,
+            "pitch_count": 28,
+            "total_frames": 43,
+            "sample_freqs": [
+              389.56,
+              382.87,
+              380.66
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.0,
+            "pitch_count": 0,
+            "total_frames": 43,
+            "sample_freqs": []
+          }
+        }
+      },
+      {
+        "time_start": 230.0,
+        "time_end": 231.0,
+        "disagreement_score": 0.0667,
+        "voiced_scores": {
+          "Energy 0.01": 0.953,
+          "Energy 0.02": 0.953,
+          "Energy 0.03": 0.953,
+          "Energy 0.05": 0.93,
+          "Energy 0.1": 0.302
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.953,
+            "pitch_count": 41,
+            "total_frames": 43,
+            "sample_freqs": [
+              249.7,
+              245.41,
+              187.06
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.953,
+            "pitch_count": 41,
+            "total_frames": 43,
+            "sample_freqs": [
+              249.7,
+              245.41,
+              187.06
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.953,
+            "pitch_count": 41,
+            "total_frames": 43,
+            "sample_freqs": [
+              249.7,
+              245.41,
+              187.06
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.93,
+            "pitch_count": 40,
+            "total_frames": 43,
+            "sample_freqs": [
+              249.7,
+              245.41,
+              187.06
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.302,
+            "pitch_count": 13,
+            "total_frames": 43,
+            "sample_freqs": [
+              249.7,
+              245.41,
+              187.06
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 231.0,
+        "time_end": 232.0,
+        "disagreement_score": 0.0403,
+        "voiced_scores": {
+          "Energy 0.01": 0.698,
+          "Energy 0.02": 0.581,
+          "Energy 0.03": 0.488,
+          "Energy 0.05": 0.349,
+          "Energy 0.1": 0.116
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.698,
+            "pitch_count": 30,
+            "total_frames": 43,
+            "sample_freqs": [
+              209.97,
+              221.17,
+              238.42
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.581,
+            "pitch_count": 25,
+            "total_frames": 43,
+            "sample_freqs": [
+              209.97,
+              221.17,
+              238.42
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.488,
+            "pitch_count": 21,
+            "total_frames": 43,
+            "sample_freqs": [
+              209.97,
+              221.17,
+              238.42
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.349,
+            "pitch_count": 15,
+            "total_frames": 43,
+            "sample_freqs": [
+              209.97,
+              221.17,
+              238.42
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.116,
+            "pitch_count": 5,
+            "total_frames": 43,
+            "sample_freqs": [
+              254.06,
+              261.51,
+              264.54
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 228.0,
+        "time_end": 229.0,
+        "disagreement_score": 0.0294,
+        "voiced_scores": {
+          "Energy 0.01": 0.721,
+          "Energy 0.02": 0.721,
+          "Energy 0.03": 0.721,
+          "Energy 0.05": 0.581,
+          "Energy 0.1": 0.279
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.721,
+            "pitch_count": 31,
+            "total_frames": 43,
+            "sample_freqs": [
+              257.01,
+              255.53,
+              255.53
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.721,
+            "pitch_count": 31,
+            "total_frames": 43,
+            "sample_freqs": [
+              257.01,
+              255.53,
+              255.53
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.721,
+            "pitch_count": 31,
+            "total_frames": 43,
+            "sample_freqs": [
+              257.01,
+              255.53,
+              255.53
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.581,
+            "pitch_count": 25,
+            "total_frames": 43,
+            "sample_freqs": [
+              257.01,
+              255.53,
+              255.53
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.279,
+            "pitch_count": 12,
+            "total_frames": 43,
+            "sample_freqs": [
+              257.01,
+              255.53,
+              255.53
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 261.0,
+        "time_end": 262.0,
+        "disagreement_score": 0.0273,
+        "voiced_scores": {
+          "Energy 0.01": 0.349,
+          "Energy 0.02": 0.349,
+          "Energy 0.03": 0.349,
+          "Energy 0.05": 0.023,
+          "Energy 0.1": 0.0
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.349,
+            "pitch_count": 15,
+            "total_frames": 43,
+            "sample_freqs": [
+              854.56,
+              884.69,
+              889.82
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.349,
+            "pitch_count": 15,
+            "total_frames": 43,
+            "sample_freqs": [
+              854.56,
+              884.69,
+              889.82
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.349,
+            "pitch_count": 15,
+            "total_frames": 43,
+            "sample_freqs": [
+              854.56,
+              884.69,
+              889.82
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.023,
+            "pitch_count": 1,
+            "total_frames": 43,
+            "sample_freqs": [
+              854.56
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.0,
+            "pitch_count": 0,
+            "total_frames": 43,
+            "sample_freqs": []
+          }
+        }
+      },
+      {
+        "time_start": 87.0,
+        "time_end": 88.0,
+        "disagreement_score": 0.0271,
+        "voiced_scores": {
+          "Energy 0.01": 0.558,
+          "Energy 0.02": 0.488,
+          "Energy 0.03": 0.395,
+          "Energy 0.05": 0.186,
+          "Energy 0.1": 0.14
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.558,
+            "pitch_count": 24,
+            "total_frames": 43,
+            "sample_freqs": [
+              223.74,
+              225.04,
+              230.3
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.488,
+            "pitch_count": 21,
+            "total_frames": 43,
+            "sample_freqs": [
+              223.74,
+              225.04,
+              230.3
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.395,
+            "pitch_count": 17,
+            "total_frames": 43,
+            "sample_freqs": [
+              223.74,
+              225.04,
+              230.3
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.186,
+            "pitch_count": 8,
+            "total_frames": 43,
+            "sample_freqs": [
+              226.34,
+              226.34,
+              285.17
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.14,
+            "pitch_count": 6,
+            "total_frames": 43,
+            "sample_freqs": [
+              285.17,
+              333.31,
+              335.24
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 242.0,
+        "time_end": 243.0,
+        "disagreement_score": 0.0261,
+        "voiced_scores": {
+          "Energy 0.01": 0.698,
+          "Energy 0.02": 0.558,
+          "Energy 0.03": 0.488,
+          "Energy 0.05": 0.419,
+          "Energy 0.1": 0.209
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.698,
+            "pitch_count": 30,
+            "total_frames": 43,
+            "sample_freqs": [
+              258.5,
+              260.0,
+              263.02
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.558,
+            "pitch_count": 24,
+            "total_frames": 43,
+            "sample_freqs": [
+              258.5,
+              260.0,
+              263.02
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.488,
+            "pitch_count": 21,
+            "total_frames": 43,
+            "sample_freqs": [
+              258.5,
+              260.0,
+              263.02
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.419,
+            "pitch_count": 18,
+            "total_frames": 43,
+            "sample_freqs": [
+              258.5,
+              260.0,
+              263.02
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.209,
+            "pitch_count": 9,
+            "total_frames": 43,
+            "sample_freqs": [
+              258.5,
+              260.0,
+              263.02
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 157.0,
+        "time_end": 158.0,
+        "disagreement_score": 0.0255,
+        "voiced_scores": {
+          "Energy 0.01": 0.953,
+          "Energy 0.02": 0.953,
+          "Energy 0.03": 0.93,
+          "Energy 0.05": 0.814,
+          "Energy 0.1": 0.535
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.953,
+            "pitch_count": 41,
+            "total_frames": 43,
+            "sample_freqs": [
+              296.94,
+              295.23,
+              296.94
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.953,
+            "pitch_count": 41,
+            "total_frames": 43,
+            "sample_freqs": [
+              296.94,
+              295.23,
+              296.94
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.93,
+            "pitch_count": 40,
+            "total_frames": 43,
+            "sample_freqs": [
+              296.94,
+              295.23,
+              296.94
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.814,
+            "pitch_count": 35,
+            "total_frames": 43,
+            "sample_freqs": [
+              296.94,
+              295.23,
+              296.94
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.535,
+            "pitch_count": 23,
+            "total_frames": 43,
+            "sample_freqs": [
+              296.94,
+              295.23,
+              296.94
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 237.0,
+        "time_end": 238.0,
+        "disagreement_score": 0.0239,
+        "voiced_scores": {
+          "Energy 0.01": 0.744,
+          "Energy 0.02": 0.744,
+          "Energy 0.03": 0.744,
+          "Energy 0.05": 0.698,
+          "Energy 0.1": 0.349
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.744,
+            "pitch_count": 32,
+            "total_frames": 43,
+            "sample_freqs": [
+              245.41,
+              248.26,
+              248.26
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.744,
+            "pitch_count": 32,
+            "total_frames": 43,
+            "sample_freqs": [
+              245.41,
+              248.26,
+              248.26
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.744,
+            "pitch_count": 32,
+            "total_frames": 43,
+            "sample_freqs": [
+              245.41,
+              248.26,
+              248.26
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.698,
+            "pitch_count": 30,
+            "total_frames": 43,
+            "sample_freqs": [
+              245.41,
+              248.26,
+              248.26
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.349,
+            "pitch_count": 15,
+            "total_frames": 43,
+            "sample_freqs": [
+              245.41,
+              248.26,
+              248.26
+            ]
+          }
+        }
+      },
+      {
+        "time_start": 205.0,
+        "time_end": 206.0,
+        "disagreement_score": 0.0199,
+        "voiced_scores": {
+          "Energy 0.01": 0.512,
+          "Energy 0.02": 0.419,
+          "Energy 0.03": 0.326,
+          "Energy 0.05": 0.279,
+          "Energy 0.1": 0.093
+        },
+        "config_results": {
+          "Energy 0.01": {
+            "voiced_ratio": 0.512,
+            "pitch_count": 22,
+            "total_frames": 43,
+            "sample_freqs": [
+              267.62,
+              267.62,
+              264.54
+            ]
+          },
+          "Energy 0.02": {
+            "voiced_ratio": 0.419,
+            "pitch_count": 18,
+            "total_frames": 43,
+            "sample_freqs": [
+              267.62,
+              267.62,
+              264.54
+            ]
+          },
+          "Energy 0.03": {
+            "voiced_ratio": 0.326,
+            "pitch_count": 14,
+            "total_frames": 43,
+            "sample_freqs": [
+              267.62,
+              267.62,
+              264.54
+            ]
+          },
+          "Energy 0.05": {
+            "voiced_ratio": 0.279,
+            "pitch_count": 12,
+            "total_frames": 43,
+            "sample_freqs": [
+              267.62,
+              267.62,
+              264.54
+            ]
+          },
+          "Energy 0.1": {
+            "voiced_ratio": 0.093,
+            "pitch_count": 4,
+            "total_frames": 43,
+            "sample_freqs": [
+              267.62,
+              267.62,
+              264.54
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
